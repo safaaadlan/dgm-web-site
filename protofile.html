@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | DMG Germany Excellence</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root { --german-blue: #003366; --accent-gold: #d4af37; --deep-dark: #001a33; }
+        
+        body { font-family: 'Inter', sans-serif; background: #fff; color: #333; }
+
+        /* Hero Header */
+        .portfolio-header {
+            background: linear-gradient(rgba(0, 51, 102, 0.85), rgba(0, 51, 102, 0.85)), 
+                        url('https://images.unsplash.com/photo-1579165466511-7033400a944a?auto=format&fit=crop&q=80');
+            background-size: cover; background-position: center;
+            padding: 120px 0; color: white; text-align: center;
+        }
+
+        /* Stats Bar */
+        .stats-bar {
+            background: var(--german-blue); color: white;
+            padding: 40px 0; margin-top: -60px; border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        /* Portfolio Sections */
+        .section-title {
+            font-weight: 800; color: var(--german-blue);
+            margin-bottom: 40px; text-align: center; position: relative;
+        }
+        .section-title::after {
+            content: ''; width: 60px; height: 4px; background: var(--accent-gold);
+            position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%);
+        }
+
+        /* Product List Styling */
+        .product-list-card {
+            border: none; border-radius: 20px; background: #f8f9fa;
+            padding: 30px; height: 100%; transition: 0.3s;
+        }
+        .product-list-card:hover { background: #fff; box-shadow: 0 15px 30px rgba(0,0,0,0.05); }
+        .product-list-card h5 { color: var(--german-blue); font-weight: 700; margin-bottom: 20px; }
+        .product-item { 
+            padding: 8px 0; border-bottom: 1px dashed #ddd; 
+            font-size: 0.95rem; display: flex; justify-content: space-between;
+        }
+
+        /* Expertise/Capability Icons */
+        .capability-icon {
+            font-size: 3rem; color: var(--accent-gold); margin-bottom: 20px;
+        }
+
+        /* CTA Section */
+        .cta-portfolio {
+            background: #f0f4f8; padding: 80px 0; border-radius: 100px 100px 0 0;
+        }
+
+        .btn-gold-large {
+            background: var(--accent-gold); color: var(--german-blue);
+            padding: 18px 45px; border-radius: 50px; font-weight: 800;
+            text-decoration: none; display: inline-block; transition: 0.3s;
+        }
+        .btn-gold-large:hover { background: var(--german-blue); color: white; transform: scale(1.05); }
+
+    </style>
+</head>
+<body>
+
+<section class="portfolio-header">
+    <div class="container" data-aos="zoom-in">
+        <h1 class="display-3 fw-bold">Success & Excellence</h1>
+        <p class="lead">From Germany to the World: A Legacy of Quality & Trust</p>
+    </div>
+</section>
+
+<div class="container">
+    <section class="stats-bar" data-aos="fade-up">
+        <div class="row text-center g-4">
+            <div class="col-md-3"><h3>100%</h3><p class="small mb-0">German Made</p></div>
+            <div class="col-md-3"><h3>6+</h3><p class="small mb-0">Core Product Categories</p></div>
+            <div class="col-md-3"><h3>EU</h3><p class="small mb-0">GMP Certified</p></div>
+            <div class="col-md-3"><h3>Global</h3><p class="small mb-0">Export Reach</p></div>
+        </div>
+    </section>
+</div>
+
+<section class="py-5 mt-5">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Our Strategic Capabilities</h2>
+        <div class="row g-4 text-center">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-microscope capability-icon"></i>
+                <h5 class="fw-bold">R&D & Science</h5>
+                <p class="text-muted small">Evidence-based formulations developed by leading German scientific experts.</p>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-file-contract capability-icon"></i>
+                <h5 class="fw-bold">Regulatory Support</h5>
+                <p class="text-muted small">Providing full dossiers, COA, and MSDS for international product registration.</p>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                <i class="fas fa-boxes capability-icon"></i>
+                <h5 class="fw-bold">Flexible Production</h5>
+                <p class="text-muted small">Scalable solutions from small batches to mass international distribution.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-5 bg-white">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up">Portfolio Highlights</h2>
+        <div class="row g-4">
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="product-list-card">
+                    <h5><i class="fas fa-capsules me-2"></i> Tablets & Capsules</h5>
+                    <div class="product-item"><span>Omega-3 Fettsäuren (1000mg)</span> <span class="badge bg-light text-dark">60/100 Caps</span></div>
+                    <div class="product-item"><span>Magnesium (400mg)</span> <span class="badge bg-light text-dark">60/100 Caps</span></div>
+                    <div class="product-item"><span>Vitamin B12</span> <span class="badge bg-light text-dark">60/100 Tabs</span></div>
+                    <div class="product-item"><span>Vitamin D3 (2000 IU)</span> <span class="badge bg-light text-dark">60/100 Tabs</span></div>
+                    <div class="product-item"><span>Vitamin D3 + K2</span> <span class="badge bg-light text-dark">60/100 Tabs</span></div>
+                    <div class="product-item"><span>B-Complex Forte</span> <span class="badge bg-light text-dark">60/100 Caps</span></div>
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="product-list-card">
+                    <h5><i class="fas fa-droplet me-2"></i> Premium Liquids & Shots</h5>
+                    <div class="product-item"><span>Glucosamin Plus (1600mg)</span> <span class="badge bg-light text-dark">500 ml</span></div>
+                    <div class="product-item"><span>Arthro Support Plus</span> <span class="badge bg-light text-dark">30x25ml Shots</span></div>
+                    <div class="product-item"><span>Collagen (15,000mg)</span> <span class="badge bg-light text-dark">30x25ml Shots</span></div>
+                    <div class="product-item"><span>Collagen & Hyaluronic Acid</span> <span class="badge bg-light text-dark">500 ml</span></div>
+                    <div class="product-item"><span>Multi-Target Liquid Formula</span> <span class="badge bg-light text-dark">Hair/Skin/Joints</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-portfolio text-center">
+    <div class="container" data-aos="zoom-in">
+        <h2 class="display-5 fw-bold mb-4" style="color: var(--german-blue);">Custom Production & Private Label</h2>
+        <p class="lead mb-5 text-muted mx-auto" style="max-width: 800px;">
+            At DMG, we don't just distribute; we create. 
+            <strong>"We can produce nearly everything according to your wishes."</strong> 
+            Partner with us to bring your unique health formulations to life with German precision.
+        </p>
+        <a href="contact.html" class="btn-gold-large shadow">START YOUR JOURNEY WITH DMG</a>
+    </div>
+</section>
+
+<footer class="py-4 text-center">
+    <p class="small text-muted mb-0">© 2026 DMG Germany | Official Distribution & Production Partner</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>AOS.init({ duration: 1000, once: true });</script>
+
+</body>
+</html>
